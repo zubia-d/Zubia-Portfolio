@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Mozilla+Text:wght@200..700&display=swap');
+
+
+*{
+    font-family: "Mozilla Text", sans-serif;;
+}
+p{
+    font-family: monospace;
+}
