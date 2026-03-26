@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { backendProjects, Sections } from "../Api/Api.jsx";
+import { Sections } from "../Api/Api.jsx";
 import { FaChevronDown, FaChevronUp } from "react-icons/fa";
 
 function Projects() {
@@ -25,7 +25,7 @@ function Projects() {
         </div>
 
         {/* Sections */}
-        <div className="space-y-8">
+        <div id="Projects" className="space-y-8">
           {Sections.map((section) => (
             <div
               key={section.id}
@@ -107,72 +107,6 @@ function Projects() {
           ))}
           
         </div>  
-        <div className="space-y-8 mt-12">
-         {
-                backendProjects.map((section) => (
-                  <div
-                    key={section.id}
-                    className=" backdrop-blur-lg  border-white p-6 transition-all duration-300"
-                  >
-                    {/* Section Header */}
-                    <div  onClick={() => toggleSection(section.id)} className="flex justify-between items-center cursor-pointer">
-                      <div className="flex items-center gap-6">
-                        <div className="text-4xl text-purple-600">
-                          {section.icon}
-                        </div>
-                        <h2 className="text-2xl font-semibold text-white">
-                          {section.title}
-                        </h2>
-                      </div>
-                      <div className="text-xl text-white">
-                        {expandedSection === section.id ? (
-                          <FaChevronUp />
-                        ) : (
-                          <FaChevronDown />
-                        )}
-                      </div>
-                    </div>
-                    {/* Expanded Content */}
-                    {expandedSection === section.id && (
-                      <div className="mt-8 grid md:grid-cols-3 gap-8">
-                        {Object.values(section.project).map((proj, index) => (
-                          <div
-                            key={index}
-                            className=" border-white border shadow-md hover:shadow-xl transition duration-300 overflow-hidden group"
-                          >
-                            {/* Project Image */}
-                            <img
-                              src={proj.image}
-                              alt={proj.name}
-                              className="w-full h-48 object-cover group-hover:scale-105 transition duration-300"
-                            />
-                            {/* Project Content */}
-                            <div className="p-6 space-y-4">
-                              <h3 className="text-xl font-bold text-white">
-                                {proj.name}
-                              </h3>
-                              <p className="text-gray-300 text-sm leading-relaxed">
-                                {proj.description}  
-                              </p>
-                              <div className="flex gap-4 pt-2">
-                                <a
-                                  href={proj.github}
-                                  target="_blank"
-                                  rel="noopener noreferrer"
-                                  className="px-4 py-2 border border-purple-600 text-purple-600  text-sm font-medium hover:bg-purple-50 transition"
-                                >
-                                  Source Code
-                                </a>
-                              </div>
-                            </div>
-                          </div>
-                        ))}
-                      </div>
-                    )}
-                  </div>
-                ))}
-            </div>
-
       </div>
     </section>
   );

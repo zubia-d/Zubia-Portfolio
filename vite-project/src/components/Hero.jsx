@@ -24,7 +24,7 @@ const Hero = () => {
             </button>
 
             <button className="px-6 py-3 border-2 border-purple-600 text-purple-600 hover:bg-purple-600 hover:text-white transition duration-300 font-bold">
-              CONTACT ME!
+              <a href="#Contact">CONTACT ME!</a>
             </button>
           </div>
         </div>

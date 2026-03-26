@@ -27,7 +27,7 @@ export default function Education() {
   ];
 
   return (
-    <section className="py-16 px-4">
+    <section id="#Education" className="py-16 px-4">
       <h1 className="text-3xl font-bold text-center mb-12 text-white">
         Educational Background
       </h1>

@@ -14,7 +14,7 @@ export default function ContactForm() {
     try {
       await emailjs.send(
         "service_5i5iodb",
-        "YOUR_TEMPLATE_ID",
+        "template_e81ye28",
         {
           name: form.name,
           email: form.email,
@@ -34,7 +34,7 @@ export default function ContactForm() {
   };
 
   return (
-    <div className="p-10 max-w-2xl mx-auto">
+    <div id="Contact" className="p-10 max-w-2xl mx-auto">
       <h1 className="text-3xl text-white mb-6">Get in Touch</h1>
 
       <form onSubmit={handleSubmit} className="space-y-4">
@@ -79,6 +79,11 @@ export default function ContactForm() {
           </p>
         )}
       </form>
+      <div className="m-auto my-10 text-center text-gray-400  text-lg">
+        <p>
+          Or Reach me at @dahrizubia222@gmail.com
+        </p>
+      </div>
     </div>
   );
 }
