@@ -1,4 +1,5 @@
 @import "tailwindcss";
+<<<<<<< HEAD
 
 *{
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;;
@@ -6,3 +7,13 @@
 p{
     font-family: monospace;
 } 
+=======
+
+
+*{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+p{
+    font-family: monospace;
+}
+>>>>>>> e19a0199ce0fdad8b8a130b29f4c85ed6f46c5a7
