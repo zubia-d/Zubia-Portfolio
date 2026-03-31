@@ -18,7 +18,7 @@ const Hero = () => {
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
             <button className="px-6 py-3 bg-purple-600 hover:bg-white text-white hover:text-black shadow-lg transition duration-300 font-bold">
-              <a href="/zubia-ghulamullah-resume.pdf" download className=" ">
+              <a href="/zubia-resume.pdf" download className=" ">
                 Download Resume
               </a>
             </button>
